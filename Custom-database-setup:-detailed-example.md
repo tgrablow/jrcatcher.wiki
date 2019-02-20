@@ -41,3 +41,7 @@ Once the application is started, you will the following log message:
 Now feel free to visit http://localhost:7070/ and check whether UI is accessible :)
 
 ![](https://github.com/tpolishchuk/jrcatcher/raw/master/docs/screens/how_to_clear_database/root_page_clear_database.png)
+
+***
+Possible next articles to read:
+* [How to add a new endpoint](https://github.com/tpolishchuk/jrcatcher/wiki/How-to-add-a-new-endpoint)
