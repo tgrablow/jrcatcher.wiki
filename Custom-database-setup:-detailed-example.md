@@ -8,7 +8,8 @@ No worries, for this purpose you have the following files in project root direct
 
 Let's say, you have started your local MySQL and want to store test data in 'local_jrc' database. You need to have the following data in your _.env.custom.db_ before starting JRC:
 
-`APP_PORT=7070
+```
+APP_PORT=7070
 
 SPRING_PROFILES_ACTIVE=customdb
 
@@ -21,7 +22,7 @@ MYSQL_PASSWORD=jrc
 
 MYSQL_ROOT_PASSWORD=**PLEASE SPECIFY HERE**
 MYSQL_ALLOW_EMPTY_PASSWORD=yes
-`
+```
 
 After _.env.custom.db_ is populated, run:
 
