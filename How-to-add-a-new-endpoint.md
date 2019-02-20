@@ -19,3 +19,8 @@ First good sign - you've obtained the response with the message "Request is capt
 Now you can press the "Refresh" button on the endpoint details page and observe an appearance of the newly caught request. All rows in this requests list are clickable and it gives you an opportunity to analyze logs more deeply.
 
 ![](https://github.com/tpolishchuk/jrcatcher/raw/master/docs/screens/how_to_add_endpoint/endpoint_info_page_caught_request.png)
+
+***
+Possible next articles to read:
+* [How to pause/resume endpoint listening](https://github.com/tpolishchuk/jrcatcher/wiki/How-to-pause-resume-endpoint-listening)
+* [How to delete an endpoint](https://github.com/tpolishchuk/jrcatcher/wiki/How-to-delete-an-endpoint)
