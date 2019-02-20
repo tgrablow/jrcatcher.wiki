@@ -5,6 +5,7 @@ JRC has simple UI to organize your endpoints and log caught requests.
 # Key features
 
 * Can be deployed to any environment
+* Stores your test data in a database defined by yourself in your own infrastructure
 * Supports connection to a custom database to log your requests
 * You can set up as many endpoints for data listening as you wish
 * You can clean request logs for selected endpoint and then reuse it for the next testing round
