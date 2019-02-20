@@ -22,5 +22,5 @@ Now you can press the "Refresh" button on the endpoint details page and observe 
 
 ***
 Possible next articles to read:
-* [How to pause/resume endpoint listening](https://github.com/tpolishchuk/jrcatcher/wiki/How-to-pause-resume-endpoint-listening)
+* [How to pause/resume endpoint listening](https://github.com/tpolishchuk/jrcatcher/wiki/How-to-pause-or-resume-endpoint-listening)
 * [How to delete an endpoint](https://github.com/tpolishchuk/jrcatcher/wiki/How-to-delete-an-endpoint)
